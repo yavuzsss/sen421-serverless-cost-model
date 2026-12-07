@@ -1,0 +1,13 @@
+faas,versus,free_tier,break_even_M_req_month,break_even_avg_req_s
+A1,A2 VM (single),True,11.41,4.34
+A1,A3 VM-HA (ASG+ALB),True,33.96,12.92
+A1,A4 Containers (Fargate+ALB),True,,
+A1b,A2 VM (single),True,25.1,9.55
+A1b,A3 VM-HA (ASG+ALB),True,121.63,46.28
+A1b,A4 Containers (Fargate+ALB),True,,
+A1,A2 VM (single),False,8.9,3.38
+A1,A3 VM-HA (ASG+ALB),False,31.33,11.92
+A1,A4 Containers (Fargate+ALB),False,,
+A1b,A2 VM (single),False,19.57,7.45
+A1b,A3 VM-HA (ASG+ALB),False,94.08,35.8
+A1b,A4 Containers (Fargate+ALB),False,,

@@ -1,0 +1,168 @@
+{
+  "region": "eu-central-1",
+  "accessed": "2026-12-07",
+  "items": {
+    "lambda_request": {
+      "usd": 2e-07,
+      "unit": "Requests",
+      "description": "AWS Lambda - Total Requests for ARM - EU (Frankfurt)",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSLambda/current/eu-central-1/index.json",
+      "published": "2026-11-25T20:57:55Z"
+    },
+    "lambda_gbs_arm_tier1": {
+      "usd": 1.33334e-05,
+      "unit": "Lambda-GB-Second",
+      "description": "AWS Lambda - Total Compute for ARM - EU (Frankfurt)-Tier-1",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSLambda/current/eu-central-1/index.json",
+      "published": "2026-11-25T20:57:55Z"
+    },
+    "lambda_gbs_arm_tier2": {
+      "usd": 1.20001e-05,
+      "unit": "Lambda-GB-Second",
+      "description": "AWS Lambda - Total Compute for ARM - EU (Frankfurt)-Tier-2",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSLambda/current/eu-central-1/index.json",
+      "published": "2026-11-25T20:57:55Z"
+    },
+    "lambda_gbs_x86_tier1": {
+      "usd": 1.66667e-05,
+      "unit": "Lambda-GB-Second",
+      "description": "AWS Lambda - Total Compute - EU (Frankfurt)-Tier-1",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSLambda/current/eu-central-1/index.json",
+      "published": "2026-11-25T20:57:55Z"
+    },
+    "apigw_http_request": {
+      "usd": 1.2e-06,
+      "unit": "Requests",
+      "description": "$1.2/million requests - API Gateway HTTP API (first 300 million)",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonApiGateway/current/eu-central-1/index.json",
+      "published": "2026-11-23T17:45:59Z"
+    },
+    "apigw_http_request_over300m": {
+      "usd": 1.08e-06,
+      "unit": "Requests",
+      "description": "$1.08/million requests - API Gateway HTTP API (more than 300 million)",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonApiGateway/current/eu-central-1/index.json",
+      "published": "2026-11-23T17:45:59Z"
+    },
+    "apigw_rest_request": {
+      "usd": 3.7e-06,
+      "unit": "Requests",
+      "description": "$3.70/million requests - first 333 million requests/month",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonApiGateway/current/eu-central-1/index.json",
+      "published": "2026-11-23T17:45:59Z"
+    },
+    "alb_hour": {
+      "usd": 0.027,
+      "unit": "Hrs",
+      "description": "$0.0270 per Network LoadBalancer-hour (or partial hour)",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSELB/current/eu-central-1/index.json",
+      "published": "2026-11-25T18:58:32Z"
+    },
+    "alb_lcu_hour": {
+      "usd": 0.008,
+      "unit": "LCU-Hrs",
+      "description": "$0.008 per used Application load balancer capacity unit-hour (or partial hour)",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSELB/current/eu-central-1/index.json",
+      "published": "2026-11-25T18:58:32Z"
+    },
+    "fargate_arm_vcpu_hour": {
+      "usd": 0.03725,
+      "unit": "hours",
+      "description": "AWS Fargate - ARM - vCPU - EU (Frankfurt)",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonECS/current/eu-central-1/index.json",
+      "published": "2026-11-25T15:02:50Z"
+    },
+    "fargate_arm_gb_hour": {
+      "usd": 0.00409,
+      "unit": "hours",
+      "description": "AWS Fargate - ARM - Memory - EU (Frankfurt)",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonECS/current/eu-central-1/index.json",
+      "published": "2026-11-25T15:02:50Z"
+    },
+    "public_ipv4_hour": {
+      "usd": 0.005,
+      "unit": "Hrs",
+      "description": "$0.005 per In-use public IPv4 address per hour",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonVPC/current/eu-central-1/index.json",
+      "published": "2026-12-04T19:25:21Z"
+    },
+    "vpc_interface_endpoint_hour": {
+      "usd": 0.012,
+      "unit": "Hrs",
+      "description": "$0.012 per VPC Endpoint Hour",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonVPC/current/eu-central-1/index.json",
+      "published": "2026-12-04T19:25:21Z"
+    },
+    "ddb_read_request_unit": {
+      "usd": 1.525e-07,
+      "unit": "ReadRequestUnits",
+      "description": "$0.1525 per million read request units (EU Central(Frankfurt))",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonDynamoDB/current/eu-central-1/index.json",
+      "published": "2026-11-25T15:02:09Z"
+    },
+    "ddb_write_request_unit": {
+      "usd": 7.625e-07,
+      "unit": "WriteRequestUnits",
+      "description": "$0.7625 per million write request units (EU Central(Frankfurt))",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonDynamoDB/current/eu-central-1/index.json",
+      "published": "2026-11-25T15:02:09Z"
+    },
+    "cw_logs_ingest_gb": {
+      "usd": 0.63,
+      "unit": "GB",
+      "description": "$0.63 per GB custom log data ingested in Standard log class - EU (Frankfurt)",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonCloudWatch/current/eu-central-1/index.json",
+      "published": "2026-11-25T15:02:40Z"
+    },
+    "dto_internet_gb": {
+      "usd": 0.09,
+      "unit": "GB",
+      "description": "$0.090 per GB - first 10 TB / month data transfer out beyond the global free tier",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSDataTransfer/current/eu-central-1/index.json",
+      "published": "2026-11-19T10:58:41Z"
+    },
+    "ec2_t4g_medium_hour": {
+      "usd": 0.0384,
+      "unit": "Hrs",
+      "description": "t4g medium EU Frankfurt Linux",
+      "vcpu": "2",
+      "memory": "4 GiB",
+      "source": "https://b0.p.awsstatic.com/pricing/2.0/meteredUnitMaps/ec2/USD/current/ec2-ondemand-without-sec-sel/EU%20(Frankfurt)/Linux/index.json",
+      "published": "2026-12-03T19:01:39Z"
+    },
+    "ec2_t4g_micro_hour": {
+      "usd": 0.0096,
+      "unit": "Hrs",
+      "description": "t4g micro EU Frankfurt Linux",
+      "vcpu": "2",
+      "memory": "1 GiB",
+      "source": "https://b0.p.awsstatic.com/pricing/2.0/meteredUnitMaps/ec2/USD/current/ec2-ondemand-without-sec-sel/EU%20(Frankfurt)/Linux/index.json",
+      "published": "2026-12-03T19:01:39Z"
+    },
+    "ec2_t4g_small_hour": {
+      "usd": 0.0192,
+      "unit": "Hrs",
+      "description": "t4g small EU Frankfurt Linux",
+      "vcpu": "2",
+      "memory": "2 GiB",
+      "source": "https://b0.p.awsstatic.com/pricing/2.0/meteredUnitMaps/ec2/USD/current/ec2-ondemand-without-sec-sel/EU%20(Frankfurt)/Linux/index.json",
+      "published": "2026-12-03T19:01:39Z"
+    },
+    "ec2_t3_small_hour": {
+      "usd": 0.024,
+      "unit": "Hrs",
+      "description": "t3 small EU Frankfurt Linux",
+      "vcpu": "2",
+      "memory": "2 GiB",
+      "source": "https://b0.p.awsstatic.com/pricing/2.0/meteredUnitMaps/ec2/USD/current/ec2-ondemand-without-sec-sel/EU%20(Frankfurt)/Linux/index.json",
+      "published": "2026-12-03T19:01:39Z"
+    },
+    "ebs_gp3_gb_month": {
+      "usd": 0.0952,
+      "unit": "GB-Mo",
+      "description": "Storage General Purpose gp3 GB Mo",
+      "source": "https://b0.p.awsstatic.com/pricing/2.0/meteredUnitMaps/ec2/USD/current/ebs.json",
+      "published": "2026-12-03T19:01:39Z"
+    }
+  }
+}

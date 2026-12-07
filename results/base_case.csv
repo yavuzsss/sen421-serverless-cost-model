@@ -1,0 +1,6 @@
+alternative,compute,front_door,storage,public_ipv4,ops,instances,total_usd
+A1 FaaS (API Gateway),0.4,3.6,0.0,0.0,0.0,-,4.0
+A1b FaaS (function URL),0.4,0.0,0.0,0.0,0.0,-,0.4
+A2 VM (single),14.02,0.0,1.9,3.65,0.0,1,19.57
+A3 VM-HA (ASG+ALB),28.03,19.98,3.81,14.6,0.0,2,66.42
+A4 Containers (Fargate+ALB),16.58,19.98,0.0,14.6,0.0,2,51.16

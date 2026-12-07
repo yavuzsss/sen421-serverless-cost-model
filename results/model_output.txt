@@ -1,0 +1,46 @@
+Base case: 3.0 M requests/month, avg 1.14 req/s, peak 11.4 req/s
+   ['A1 FaaS (API Gateway)', 0.4, 3.6, 0.0, 0.0, 0.0, '-', 4.0]
+   ['A1b FaaS (function URL)', 0.4, 0.0, 0.0, 0.0, 0.0, '-', 0.4]
+   ['A2 VM (single)', 14.02, 0.0, 1.9, 3.65, 0.0, 1, 19.57]
+   ['A3 VM-HA (ASG+ALB)', 28.03, 19.98, 3.81, 14.6, 0.0, 2, 66.42]
+   ['A4 Containers (Fargate+ALB)', 16.58, 19.98, 0.0, 14.6, 0.0, 2, 51.16]
+  common: {'dynamodb': 0.823, 'logs': 0.378, 'dto': 0.0, 'dto_gb': 12.0}
+  A2 single-VM capacity limit: 31.5 M req/month
+Break-even points (M requests/month, avg req/s):
+   ['A1', 'A2 VM (single)', True, 11.41, 4.34]
+   ['A1', 'A3 VM-HA (ASG+ALB)', True, 33.96, 12.92]
+   ['A1', 'A4 Containers (Fargate+ALB)', True, None, None]
+   ['A1b', 'A2 VM (single)', True, 25.1, 9.55]
+   ['A1b', 'A3 VM-HA (ASG+ALB)', True, 121.63, 46.28]
+   ['A1b', 'A4 Containers (Fargate+ALB)', True, None, None]
+   ['A1', 'A2 VM (single)', False, 8.9, 3.38]
+   ['A1', 'A3 VM-HA (ASG+ALB)', False, 31.33, 11.92]
+   ['A1', 'A4 Containers (Fargate+ALB)', False, None, None]
+   ['A1b', 'A2 VM (single)', False, 19.57, 7.45]
+   ['A1b', 'A3 VM-HA (ASG+ALB)', False, 94.08, 35.8]
+   ['A1b', 'A4 Containers (Fargate+ALB)', False, None, None]
+Marginal FaaS cost per 1M requests: API GW 2.200 USD, function URL 1.000 USD
+  API Gateway share of A1 marginal cost: 55 %
+Sensitivity A1 vs A2 (M req/month), rows=memory, cols=duration [25, 50, 100, 120, 200, 400, 800]
+    128 [14.1, 14.1, 14.1, 14.1, 14.1, 12.1, 9.2]
+    256 [14.1, 14.1, 14.1, 13.9, 12.1, 9.2, 6.2]
+    512 [14.1, 14.1, 12.1, 11.4, 9.2, 6.2, 3.7]
+   1024 [14.1, 12.1, 9.2, 8.4, 6.2, 3.7, 2.1]
+   2048 [12.1, 9.2, 6.2, 5.5, 3.7, 2.1, 1.1]
+Sensitivity to PAR (M req/month):
+   [1, 11.4, 34.0, 26.7]
+   [2, 11.4, 34.0, 26.7]
+   [3, 11.4, 34.0, 32.4]
+   [5, 11.4, 34.0, 55.0]
+   [7, 11.4, 34.0, 'none']
+   [10, 11.4, 34.0, 'none']
+   [15, 11.4, 34.0, 'none']
+   [20, 11.4, 43.2, 'none']
+   [30, 'none', 135.9, 'none']
+   [40, 'none', 'none', 'none']
+   [50, 'none', 'none', 'none']
+  ops   0 USD/month -> A1 vs A2 break-even 11.4 M
+  ops  10 USD/month -> A1 vs A2 break-even 16.0 M
+  ops  25 USD/month -> A1 vs A2 break-even 22.8 M
+  ops  50 USD/month -> A1 vs A2 break-even none (FaaS always cheaper)
+figures written to ..\report\fig
